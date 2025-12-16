@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: 0;
+}
+::selection {
+  background-color: rgb(111, 111, 113);
+}
+html {
+  font-size: 62.5%;
+}
+body {
+  overflow-x: hidden;
+}
+.txt-large {
+  font-size: 4rem;
+}
+.txt-medium {
+  font-size: 3rem;
+}
+.txt-small {
+  font-size: 2.3rem;
+}
+.txt-verysmall {
+  font-size: 1.8rem;
+}
+.active {
+  border-bottom: 1px solid goldenrod;
+}
+.e-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.txt-center {
+  text-align: center;
+}
+.w{
+    color: white;
+}
+table,
+th,
+td {
+  font-size: 3rem;
+  border: 1px solid white;
+  border-collapse: collapse;
+}
+#brand {
+  padding: 0px 10px;
+}
+.icon-action {
+  padding: 0;
+  margin: 0;
+  gap: 1rem;
+}
+#img{
+    flex-direction: column;
+}
